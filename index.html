@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090b" />
+  <title>Shubham Kumar — Software Developer | Backend &amp; Full-Stack</title>
+  <meta
+    name="description"
+    content="Portfolio of Shubham Kumar, a Software Developer with 4+ years of experience building ERP/LMS modules, e-commerce applications, and database-backed REST APIs with Laravel, React.js, FastAPI, MySQL, and PostgreSQL."
+  />
+  <meta property="og:title" content="Shubham Kumar — Software Developer" />
+  <meta
+    property="og:description"
+    content="Backend &amp; Full-Stack Software Developer delivering maintainable web applications, ERP/LMS platforms, and reliable REST APIs."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Shubham Kumar Home">
+        <span class="brand-mark">SK<span class="accent-dot">.</span></span>
+        <span class="brand-meta">Software Developer</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#work" class="nav-link" data-nav="work">Work</a>
+        <a href="#about" class="nav-link" data-nav="about">Skills</a>
+        <a href="#experience" class="nav-link" data-nav="experience">Experience</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="commandTrigger"
+          aria-label="Open command palette"
+          title="Command palette (Ctrl+K)"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="cmd-label">Search</span>
+          <kbd class="kbd" id="cmdKbd">Ctrl K</kbd>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary header-cta">Let's talk</a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile navigation" class="container mobile-nav">
+        <a href="#work" class="mobile-link">Work</a>
+        <a href="#about" class="mobile-link">Skills</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <div class="mobile-menu-footer">
+          <button type="button" class="btn btn-secondary btn-full js-copy-email">
+            Copy email address
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content reveal visible">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Backend &amp; Full-Stack Development · Mumbai, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Shubham Kumar<span class="title-dim">.</span><br />
+            <span class="hero-title-sub">Building reliable web systems &amp; APIs</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Software Developer with <strong>4+ years of experience</strong> building and
+            maintaining business web applications using <strong>Laravel</strong>,
+            <strong>React.js</strong>, <strong>FastAPI</strong>, <strong>MySQL</strong>, and
+            <strong>PostgreSQL</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              <span>View selected work</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary js-copy-email" id="copyEmailHero">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              <span>shubham.patna20@gmail.com</span>
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <a href="tel:+917070332658" class="social-link" aria-label="Call Shubham Kumar">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>+91 7070332658</span>
+            </a>
+            <a href="mailto:shubham.patna20@gmail.com" class="social-link" aria-label="Email Shubham Kumar">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+            <a href="#education" class="social-link" aria-label="Jump to education">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>MCA · 9.2 CGPA</span>
+            </a>
+            <span class="social-hint">
+              Press <kbd class="kbd">Ctrl</kbd> <kbd class="kbd">K</kbd> to navigate
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Right: Developer Terminal Snapshot Card -->
+        <aside class="hero-card spotlight-card reveal visible" aria-label="Developer profile snapshot">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="terminal-filename">developer.config.js</span>
+            <span class="terminal-badge">IST</span>
+          </div>
+
+          <pre class="terminal-code"><code><span class="tok-kw">export const</span> <span class="tok-var">developer</span> = {
+  <span class="tok-key">name</span>: <span class="tok-str">"Shubham Kumar"</span>,
+  <span class="tok-key">role</span>: <span class="tok-str">"Software Developer"</span>,
+  <span class="tok-key">focus</span>: [
+    <span class="tok-str">"Backend &amp; REST APIs"</span>,
+    <span class="tok-str">"ERP / LMS Modules"</span>,
+    <span class="tok-str">"E-Commerce Web Apps"</span>
+  ],
+  <span class="tok-key">stack</span>: [<span class="tok-str">"Laravel"</span>, <span class="tok-str">"React"</span>, <span class="tok-str">"FastAPI"</span>],
+  <span class="tok-key">databases</span>: [<span class="tok-str">"MySQL"</span>, <span class="tok-str">"PostgreSQL"</span>],
+  <span class="tok-key">company</span>: <span class="tok-str">"Digi Ritual Pvt Ltd"</span>,
+  <span class="tok-key">localTime</span>: <span class="tok-str">"<span id="liveTime">--:--:--</span>"</span>,
+};</code></pre>
+
+          <div class="terminal-footer">
+            <div class="terminal-metric">
+              <span class="metric-label">Experience</span>
+              <span class="metric-val">4+ Years</span>
+            </div>
+            <div class="terminal-metric">
+              <span class="metric-label">Timezone</span>
+              <span class="metric-val">UTC+5:30 (IST)</span>
+            </div>
+            <div class="terminal-metric">
+              <span class="metric-label">Location</span>
+              <span class="metric-val status-text">
+                <span class="mini-dot"></span> Mumbai
+              </span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Metrics & Core Stack Strip -->
+    <section class="stats-strip" aria-label="Highlights and technologies">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <div class="stat-item">
+            <span class="stat-value">4+ yrs</span>
+            <span class="stat-label">Software development experience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">6+</span>
+            <span class="stat-label">ERP &amp; business modules delivered</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">2</span>
+            <span class="stat-label">API ecosystems: Laravel &amp; FastAPI</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">9.2 / 10</span>
+            <span class="stat-label">MCA CGPA · Amity University</span>
+          </div>
+        </div>
+
+        <div class="tech-bar reveal" aria-label="Core technologies">
+          <span class="tech-bar-label">Core stack</span>
+          <div class="tech-list">
+            <span class="tech-chip">PHP</span>
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">JavaScript</span>
+            <span class="tech-chip">Laravel</span>
+            <span class="tech-chip">FastAPI</span>
+            <span class="tech-chip">React.js</span>
+            <span class="tech-chip">MySQL</span>
+            <span class="tech-chip">PostgreSQL</span>
+            <span class="tech-chip">Tailwind</span>
+            <span class="tech-chip">Bootstrap</span>
+            <span class="tech-chip">Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">01 / Selected Work</p>
+            <h2 class="section-title">Systems &amp; applications I've delivered</h2>
+          </div>
+
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              All <span class="filter-count" data-count="all">6</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">
+              Full-Stack
+            </button>
+            <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false">
+              Backend &amp; APIs
+            </button>
+            <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">
+              Frontend
+            </button>
+            <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">
+              Mobile
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <noscript>
+          <p class="noscript-note">
+            Enable JavaScript to browse interactive project details and filter by category.
+          </p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- About & Technical Skills Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="section-eyebrow">02 / Summary &amp; Skills</p>
+            <h2 class="section-title">Maintainable code.<br />Reliable delivery.</h2>
+            <p class="body-text">
+              I'm a Software Developer with 4+ years of experience building and maintaining
+              business web applications using Laravel, React.js, FastAPI, MySQL, and PostgreSQL.
+            </p>
+            <p class="body-text">
+              Across ERP/LMS platforms, e-commerce applications, and database-backed REST APIs,
+              I focus on clear architecture, database reliability, practical debugging, and
+              smooth cross-functional collaboration.
+            </p>
+            <div class="about-principles">
+              <div class="principle">
+                <span class="principle-num">01</span>
+                <span><strong>Languages:</strong> PHP, Python, JavaScript.</span>
+              </div>
+              <div class="principle">
+                <span class="principle-num">02</span>
+                <span><strong>Databases:</strong> MySQL, PostgreSQL, query optimization, and database transactions.</span>
+              </div>
+              <div class="principle">
+                <span class="principle-num">03</span>
+                <span><strong>Engineering Practices:</strong> SDLC, software design, testing, debugging, Git, deployment &amp; maintenance.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="capabilities-stack reveal">
+            <article class="cap-card spotlight-card">
+              <div class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                  <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                  <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="cap-title">Backend &amp; API Development</h3>
+                <p class="cap-desc">
+                  Building and integrating database-backed RESTful APIs, approval workflows,
+                  ERP/LMS modules, and business logic services.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">PHP</span>
+                  <span class="tag">Laravel</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">RESTful APIs</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="cap-card spotlight-card">
+              <div class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="cap-title">Frontend Technologies</h3>
+                <p class="cap-desc">
+                  Responsive, reusable UI components and analytical dashboards focused on
+                  maintainability, performance, and cross-browser compatibility.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">React.js</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">HTML5</span>
+                  <span class="tag">Tailwind</span>
+                  <span class="tag">Bootstrap</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="cap-card spotlight-card">
+              <div class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="cap-title">Database Management</h3>
+                <p class="cap-desc">
+                  Relational schema design, transactional workflows for critical operations,
+                  and query optimization for steady application performance.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">MySQL</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Transactions</span>
+                  <span class="tag">Query Optimization</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="cap-card spotlight-card">
+              <div class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="cap-title">Software Engineering Practices</h3>
+                <p class="cap-desc">
+                  End-to-end ownership across software design, debugging API-driven workflows,
+                  testing, version control, deployment, and maintenance.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">SDLC</span>
+                  <span class="tag">Git</span>
+                  <span class="tag">Testing</span>
+                  <span class="tag">Debugging</span>
+                  <span class="tag">Deployment</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">03 / Experience</p>
+            <h2 class="section-title">Professional experience</h2>
+          </div>
+          <a href="#contact" class="btn btn-secondary btn-sm">Get in touch</a>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Mar 2026 — Present</span>
+              <span class="timeline-loc">Mumbai, India</span>
+            </div>
+            <div class="timeline-content spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Software Developer</h3>
+                  <p class="timeline-company">Digi Ritual Private Limited</p>
+                </div>
+                <span class="badge-subtle">Current</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Developed <strong>e-commerce web applications</strong> using React.js and
+                  Laravel REST APIs, integrating frontend features with backend services and data flows.
+                </li>
+                <li>
+                  Built <strong>responsive, reusable React.js components</strong> for corporate
+                  websites, supporting performance, maintainability, and cross-browser compatibility.
+                </li>
+                <li>
+                  Developed and streamlined business workflows for a client-specific e-commerce
+                  web application.
+                </li>
+                <li>
+                  Worked on a <strong>media planning platform</strong> using Python (FastAPI) and
+                  PostgreSQL covering client asset submissions, administrative review, and approval workflows.
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">React.js</span>
+                <span class="tag">Laravel</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">REST APIs</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">May 2022 — Mar 2026</span>
+              <span class="timeline-loc">Patna, India</span>
+            </div>
+            <div class="timeline-content spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Software Developer</h3>
+                  <p class="timeline-company">School Digitalised Pvt Ltd</p>
+                </div>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Designed, developed, and maintained <strong>ERP modules</strong> for student
+                  management, marks management, admissions, inventory, school transport, and library management.
+                </li>
+                <li>
+                  Built and integrated <strong>database-backed APIs</strong> for stock management,
+                  asset audits, fleet routing, live transport tracking, and student registration.
+                </li>
+                <li>
+                  Implemented <strong>transactional library APIs</strong> for issue/return workflows,
+                  due-date tracking, and fine calculation; supported reliable day-to-day operations.
+                </li>
+                <li>
+                  Developed <strong>LMS assessment and reporting features</strong>, including
+                  question creation, marks allocation, and analytical dashboards.
+                </li>
+                <li>
+                  Developed an <strong>Android-based school bus tracking application</strong> to
+                  help monitor school bus locations.
+                </li>
+                <li>
+                  Optimized application and database performance; investigated and resolved issues
+                  in API-driven software workflows.
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">PHP</span>
+                <span class="tag">Laravel</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Android</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Education Subsection -->
+        <div class="education-block reveal" id="education">
+          <div class="education-header">
+            <p class="section-eyebrow">Education</p>
+          </div>
+          <article class="education-card spotlight-card">
+            <div class="education-left">
+              <div class="cap-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="education-degree">Master of Computer Applications (MCA)</h3>
+                <p class="education-school">Amity University</p>
+              </div>
+            </div>
+            <div class="education-meta">
+              <span class="education-year">2019 — 2022</span>
+              <span class="education-cgpa">CGPA: 9.2 / 10.0</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card spotlight-card reveal">
+          <div class="contact-info">
+            <p class="section-eyebrow">04 / Contact</p>
+            <h2 class="section-title">Let's build something dependable together.</h2>
+            <p class="body-text">
+              Available for conversations about backend &amp; full-stack engineering roles,
+              business web applications, and API development. Reach out directly by email or phone.
+            </p>
+
+            <div class="contact-direct">
+              <button type="button" class="email-copy-box js-copy-email" id="copyEmailContact">
+                <span class="email-copy-label">Direct email</span>
+                <span class="email-copy-row">
+                  <span class="email-address">shubham.patna20@gmail.com</span>
+                  <span class="copy-pill">Copy</span>
+                </span>
+              </button>
+
+              <button type="button" class="email-copy-box js-copy-phone" id="copyPhoneContact">
+                <span class="email-copy-label">Phone / WhatsApp</span>
+                <span class="email-copy-row">
+                  <span class="email-address">+91 7070332658</span>
+                  <span class="copy-pill">Copy</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="contact-links">
+              <a href="mailto:shubham.patna20@gmail.com" class="contact-link-item">Send email ↗</a>
+              <a href="tel:+917070332658" class="contact-link-item">Call now ↗</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="nameInput">Name</label>
+              <input
+                type="text"
+                id="nameInput"
+                name="name"
+                placeholder="Your name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="emailInput">Email</label>
+              <input
+                type="email"
+                id="emailInput"
+                name="email"
+                placeholder="you@company.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="messageInput">Message</label>
+              <textarea
+                id="messageInput"
+                name="message"
+                rows="4"
+                placeholder="Tell me about the role, project, or collaboration..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <span>Compose email message</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+              </button>
+            </div>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-mark small">SK<span class="accent-dot">.</span></span>
+        <span class="footer-copy">© <span id="currentYear">2026</span> Shubham Kumar. All rights reserved.</span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-tech">Backend &amp; Full-Stack Developer</span>
+        <button type="button" class="back-to-top" id="scrollTopBtn" aria-label="Back to top">
+          Top ↑
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div
+    class="modal-overlay"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <span class="modal-meta-label" id="modalMetaLabel">Project Details</span>
+        <div class="modal-nav-controls">
+          <button type="button" class="icon-btn" id="modalPrev" aria-label="Previous project" title="Previous project (←)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6"></path>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="modalNext" aria-label="Next project" title="Next project (→)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6"></path>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="modalClose" aria-label="Close modal" title="Close (Esc)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette Modal (Ctrl+K / Cmd+K) -->
+  <div
+    class="modal-overlay command-overlay"
+    id="commandModal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Command palette"
+    hidden
+  >
+    <div class="command-dialog">
+      <div class="command-search-row">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="text"
+          id="commandInput"
+          placeholder="Type a command or search projects..."
+          autocomplete="off"
+          aria-label="Search commands and projects"
+        />
+        <kbd class="kbd">ESC</kbd>
+      </div>
+      <ul class="command-list" id="commandList" role="listbox">
+        <!-- Populated dynamically by script.js -->
+      </ul>
+      <div class="command-footer">
+        <span><kbd class="kbd">↑</kbd> <kbd class="kbd">↓</kbd> navigate</span>
+        <span><kbd class="kbd">↵</kbd> select</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
